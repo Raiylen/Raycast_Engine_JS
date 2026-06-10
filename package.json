@@ -1,0 +1,11 @@
+{
+  "name": "raycasting",
+  "version": "1.0.0",
+  "description": "",
+  "main": "p5.js",
+  "scripts": {
+    "start": "http-server ."
+  },
+  "author": "",
+  "license": "ISC"
+}
